@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Andrew Sheriff's frontend developer portfolio built with HTML, CSS, and JavaScript." />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar">
+      <h1 class="logo">Andrew B Sheriff</h1>
+       <button id="menuToggle" class="menu-toggle" aria-label="Open menu">
+    ☰
+  </button>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+  <span class="toggle-thumb"></span>
+</button>
+    </nav>
+
+    <section class="hero">
+  <p class="eyebrow">Frontend Developer in Progress</p>
+  <h2>Hi, I’m Andrew Sheriff.</h2>
+  <p>
+    I build responsive websites with HTML, CSS, and JavaScript while growing
+    into modern frontend development.
+  </p>
+
+  <div class="hero-actions">
+    <a href="#projects" class="btn">View My Work</a>
+    <a href="#contact" class="btn secondary-btn">Contact Me</a>
+  </div>
+</section>
+  </header>
+
+  <main>
+   <section id="about" class="section about-section">
+  <div>
+    <h2>About Me</h2>
+    <p>
+      I am a frontend developer in progress, building practical projects with
+      HTML, CSS, and JavaScript. I enjoy learning by creating real websites,
+      improving my design eye, and turning ideas into clean user interfaces.
+    </p>
+    <p>
+      My current goal is to become confident with core frontend skills before
+      moving into React, Next.js, and other modern tools.
+    </p>
+  </div>
+
+  <div class="about-card">
+    <h3>Currently Learning</h3>
+    <ul>
+      <li>JavaScript fundamentals</li>
+      <li>Responsive web design</li>
+      <li>DOM manipulation</li>
+      <li>Frontend project structure</li>
+    </ul>
+  </div>
+</section>
+
+    <section id="skills" class="section">
+  <h2>Skills</h2>
+
+  <div class="skills-grid">
+    <article class="skill-card">
+      <h3>Core</h3>
+      <div class="skills-list">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+      </div>
+    </article>
+
+    <article class="skill-card">
+      <h3>Currently Learning</h3>
+      <div class="skills-list">
+        <span>DOM</span>
+        <span>Responsive Design</span>
+        <span>Git</span>
+      </div>
+    </article>
+
+    <article class="skill-card">
+      <h3>Next Goals</h3>
+      <div class="skills-list">
+        <span>React</span>
+        <span>Next.js</span>
+        <span>Tailwind CSS</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="filter-buttons">
+  <button class="filter-btn active" data-filter="all">All</button>
+  <button class="filter-btn" data-filter="html">HTML/CSS</button>
+  <button class="filter-btn" data-filter="javascript">JavaScript</button>
+  <button class="filter-btn" data-filter="react">React</button>
+  <button class="filter-btn" data-filter="nextjs">Next.js</button>
+</div>
+
+<div class="project-grid">
+  <article class="project-card" data-category="html">
+    <div class="project-image">HTML</div>
+    <div class="project-content">
+      <h3>Portfolio Website</h3>
+      <p>
+        A responsive personal portfolio built with HTML, CSS, and JavaScript.
+        It includes dark mode, project filtering, and a contact form.
+      </p>
+      <div class="project-tags">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+      </div>
+      <a href="#" class="project-link">View Project</a>
+    </div>
+  </article>
+
+  <article class="project-card" data-category="javascript">
+    <div class="project-image">JS</div>
+    <div class="project-content">
+      <h3>JavaScript Project Coming Soon</h3>
+      <p>
+        A future JavaScript project focused on logic, user interaction, and DOM
+        manipulation.
+      </p>
+      <div class="project-tags">
+        <span>JavaScript</span>
+        <span>DOM</span>
+      </div>
+      <a href="#" class="project-link">Coming Soon</a>
+    </div>
+  </article>
+
+  <article class="project-card" data-category="react">
+    <div class="project-image">React</div>
+    <div class="project-content">
+      <h3>React Project Coming Soon</h3>
+      <p>
+        A future React project built with reusable components and modern
+        frontend patterns.
+      </p>
+      <div class="project-tags">
+        <span>React</span>
+        <span>Components</span>
+      </div>
+      <a href="#" class="project-link">Coming Soon</a>
+    </div>
+  </article>
+    
+<article class="project-card" data-category="nextjs">
+  <div class="project-image">Next.js</div>
+  <div class="project-content">
+    <h3>Next.js Project Coming Soon</h3>
+    <p>
+      A future Next.js project focused on routing, pages, SEO, and deployment
+      with modern frontend tools.
+    </p>
+    <div class="project-tags">
+      <span>Next.js</span>
+      <span>Routing</span>
+      <span>SEO</span>
+    </div>
+    <a href="#" class="project-link">Coming Soon</a>
+  </div>
+</article>
+</div>
+   </section>
+
+   <section id="contact" class="section">
+  <h2>Contact</h2>
+  <p>You can reach me at: andrewbsheriff0@gmail.com</p>
+
+  <form id="contactForm" class="contact-form">
+    <input id="nameInput" type="text" placeholder="Your name" />
+    <input id="emailInput" type="email" placeholder="Your email" />
+    <textarea id="messageInput" placeholder="Your message"></textarea>
+    <p id="charCount" class="char-count">0 / 200 characters</p>
+    <button type="submit" class="btn">Send Message</button>
+    <p id="formMessage" class="form-message"></p>
+  </form>
+</section>
+  </main>
+
+  <footer class="site-footer">
+  <p>&copy; 2026 Andrew Sheriff. All rights reserved.</p>
+
+  <div class="footer-links">
+    <a href="mailto:andrewbsheriff0@gmail.com">Email</a>
+    <a href="#" target="_blank">GitHub</a>
+    <a href="#" target="_blank">LinkedIn</a>
+  </div>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
